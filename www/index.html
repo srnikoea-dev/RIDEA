@@ -5,50 +5,50 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RIDEA</title>
 <style>
-@font-face{font-family:Poppins;font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:Poppins;font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:Poppins;font-weight:700;src:url(fonts/poppins-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:Poppins;font-weight:800;src:url(fonts/poppins-latin-800-normal.woff2) format('woff2')}
-:root{--deep:#0B1F3A;--ink:#12355B;--ink2:#1E4E8C;--teal:#14B8A6;--sky:#8FD3F4;--mist:#EAF4FB;--paper:#F4F7FB;--card:#fff;--text:#14212F;--mute:#5F7285;--line:#D9E4EE;--ok:#1F9D6B;--bad:#D64550;--amber:#F2A93B}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:400;font-display:swap;src:url(fonts/plus-jakarta-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:600;font-display:swap;src:url(fonts/plus-jakarta-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-display:swap;src:url(fonts/plus-jakarta-sans-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-weight:800;font-display:swap;src:url(fonts/plus-jakarta-sans-latin-800-normal.woff2) format('woff2')}
+:root{--deep:#2B0E09;--ink:#B8290E;--ink2:#E04E12;--teal:#F28C0F;--sky:#FFD9C7;--mist:#FFEFE8;--paper:#FFF8F5;--card:#fff;--text:#231815;--mute:#7B655E;--line:#EBD8D0;--ok:#1E8E5A;--bad:#BA1A1A;--amber:#F5B301}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;height:100%;background:var(--paper);color:var(--text);font:14.5px/1.45 Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html,body{margin:0;height:100%;background:var(--paper);color:var(--text);font:15.5px/1.5 'Plus Jakarta Sans',system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 #app{display:flex;flex-direction:column;height:100%}
 .top{background:linear-gradient(135deg,var(--deep),var(--ink2));color:#fff;padding:calc(env(safe-area-inset-top,0px) + 12px) 14px 14px;border-radius:0 0 22px 22px;display:flex;align-items:center;gap:10px}
 .top button{border:0;background:rgba(255,255,255,.16);color:#fff;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;padding:0}
 .top svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.top b{display:block;font-size:17px;font-weight:700;line-height:1.2}
-.top span{color:var(--sky);font-size:12px}
+.top b{display:block;font-size:18.5px;font-weight:700;line-height:1.2}
+.top span{color:var(--sky);font-size:13px}
 main{flex:1;overflow:auto;padding:16px 16px 24px}
 nav{display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 2px calc(env(safe-area-inset-bottom,0px) + 6px)}
-nav button{flex:1;border:0;background:none;color:var(--mute);font:600 10.5px Poppins,system-ui;padding:6px 0;display:flex;flex-direction:column;align-items:center;gap:3px;border-radius:12px}
+nav button{flex:1;border:0;background:none;color:var(--mute);font:600 11.5px 'Plus Jakarta Sans',system-ui;padding:6px 0;display:flex;flex-direction:column;align-items:center;gap:3px;border-radius:12px}
 nav button svg,.tile svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 nav button.on{color:var(--ink);background:var(--mist)}
-h2{margin:4px 0 12px;font-size:17px;font-weight:700}
-.hero{position:relative;overflow:hidden;color:#fff;margin:-16px -16px 16px;padding:calc(env(safe-area-inset-top,0px) + 16px) 20px 22px;border-radius:0 0 30px 30px;background:radial-gradient(circle at 90% 0%,rgba(20,184,166,.45),transparent 45%),radial-gradient(circle at 0% 100%,rgba(242,169,59,.22),transparent 40%),linear-gradient(165deg,var(--deep),var(--ink2))}
+h2{margin:4px 0 12px;font-size:18.5px;font-weight:700}
+.hero{position:relative;overflow:hidden;color:#fff;margin:-16px -16px 16px;padding:calc(env(safe-area-inset-top,0px) + 16px) 20px 22px;border-radius:0 0 30px 30px;background:radial-gradient(circle at 90% 0%,rgba(255,150,50,.45),transparent 45%),radial-gradient(circle at 0% 100%,rgba(255,205,120,.22),transparent 40%),linear-gradient(165deg,var(--deep),var(--ink2))}
 .hrow{display:flex;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:10px}
-.brand svg{width:34px;height:34px;border-radius:10px}
-.brand b{font-size:20px;font-weight:800;letter-spacing:3px}
-.tg{margin:6px 0 0;color:var(--sky);font-size:11.5px;letter-spacing:.3px}
+.brand .logo{width:44px;height:44px;border-radius:12px;display:block}
+.brand b{font-size:28px;font-weight:800;letter-spacing:3px}
+.tg{margin:6px 0 0;color:var(--sky);font-size:12.5px;letter-spacing:.3px}
 .bell{position:relative;border:0;background:rgba(255,255,255,.16);color:#fff;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;padding:0}
 .bell svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.badge{position:absolute;top:-4px;right:-4px;background:var(--bad);color:#fff;font:700 10px Poppins;min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center;padding:0 4px;font-style:normal}
-.avatar{width:58px;height:58px;border-radius:50%;object-fit:cover;background:var(--teal);color:#fff;display:grid;place-items:center;font:700 24px Poppins;border:3px solid rgba(255,255,255,.4);flex:none}
-.hi{font-size:21px;font-weight:700;line-height:1.2}
-.dt{font-size:12.5px;color:var(--sky)}
-.pbtn{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.14);color:#fff;border-radius:20px;padding:6px 14px;font:600 12.5px Poppins;margin-top:16px}
+.badge{position:absolute;top:-4px;right:-4px;background:var(--bad);color:#fff;font:700 11px 'Plus Jakarta Sans',system-ui,sans-serif;min-width:18px;height:18px;border-radius:9px;display:grid;place-items:center;padding:0 4px;font-style:normal}
+.avatar{width:58px;height:58px;border-radius:50%;object-fit:cover;background:var(--teal);color:#fff;display:grid;place-items:center;font:700 26px 'Plus Jakarta Sans',system-ui,sans-serif;border:3px solid rgba(255,255,255,.4);flex:none}
+.hi{font-size:22.5px;font-weight:700;line-height:1.2}
+.dt{font-size:13.5px;color:var(--sky)}
+.pbtn{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.14);color:#fff;border-radius:20px;padding:6px 14px;font:600 13.5px 'Plus Jakarta Sans',system-ui,sans-serif;margin-top:16px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 4px 11px;text-align:center;font:600 11.5px/1.25 Poppins,system-ui;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:8px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 4px 11px;text-align:center;font:600 12.5px/1.25 'Plus Jakarta Sans',system-ui;color:var(--text);display:flex;flex-direction:column;align-items:center;gap:8px}
 .tile i{width:48px;height:48px;border-radius:15px;display:grid;place-items:center}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
 .row{display:flex;align-items:center;gap:10px}
 .grow{flex:1;min-width:0}
 .title{font-weight:600}
-.sub{color:var(--mute);font-size:12.5px}
-.btn{border:0;border-radius:12px;padding:11px 16px;font:600 13.5px Poppins,system-ui;background:var(--ink);color:#fff}
+.sub{color:var(--mute);font-size:13.5px}
+.btn{border:0;border-radius:12px;padding:11px 16px;font:600 14.5px 'Plus Jakarta Sans',system-ui;background:var(--ink);color:#fff}
 .btn.alt{background:var(--mist);color:var(--ink)}
 .btn.ghost{background:none;color:var(--bad);padding:8px}
-.btn.sm{padding:8px 12px;font-size:12.5px}
+.btn.sm{padding:8px 12px;font-size:13.5px}
 .btn.wide{width:100%}
 .btns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 .sel{outline:2px solid var(--ink2);background:var(--mist)}
@@ -56,9 +56,9 @@ h2{margin:4px 0 12px;font-size:17px;font-weight:700}
 input,select,textarea{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;background:#fff;color:var(--text)}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--sky);border-color:var(--ink2)}
 input[type=checkbox]{width:20px;height:20px}
-.fl{display:block;font-weight:600;font-size:12.5px;margin:10px 0 4px;color:var(--mute)}
+.fl{display:block;font-weight:600;font-size:13.5px;margin:10px 0 4px;color:var(--mute)}
 .tw{overflow:auto;border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:10px}
-table{border-collapse:separate;border-spacing:0;font-size:12.5px}
+table{border-collapse:separate;border-spacing:0;font-size:13.5px}
 th{background:var(--sky);color:var(--ink);padding:8px 6px;font-weight:700;border-bottom:1px solid #fff;white-space:nowrap}
 td{padding:4px;border-bottom:1px solid var(--line);text-align:center}
 td.n{position:sticky;left:0;background:#fff;text-align:left;padding:8px 10px;min-width:130px;font-weight:600;z-index:1;border-right:1px solid var(--line)}
@@ -66,48 +66,62 @@ th.n{position:sticky;left:0;z-index:2;text-align:left}
 td input{width:50px;padding:7px 2px;text-align:center;border-radius:8px}
 td input.tp{background:var(--mist);font-weight:700}
 td.nr{font-weight:800;color:var(--ink);min-width:44px;background:var(--mist)}
-.modal{position:fixed;inset:0;background:rgba(10,25,45,.55);display:flex;align-items:flex-end;z-index:9}
+.modal{position:fixed;inset:0;background:rgba(43,14,9,.55);display:flex;align-items:flex-end;z-index:9}
 .sheet{background:#fff;width:100%;max-height:85%;overflow:auto;border-radius:20px 20px 0 0;padding:18px 18px calc(env(safe-area-inset-bottom,0px) + 18px)}
-.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:13.5px;z-index:99;max-width:90%;text-align:center}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14.5px;z-index:99;max-width:90%;text-align:center}
 .stat{display:flex;gap:8px;margin-bottom:14px}
 .stat div{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
-.stat b{display:block;font-size:22px;color:var(--ink)}
-.stat span{font-size:12px;color:var(--mute)}
+.stat b{display:block;font-size:24px;color:var(--ink)}
+.stat span{font-size:13px;color:var(--mute)}
 .bar{height:9px;border-radius:6px;background:var(--line);overflow:hidden;margin:8px 0 4px}
 .bar i{display:block;height:100%;border-radius:6px}
-.pill{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px}
-.g{background:#DDF4EA;color:#15734E}.y{background:#FDEFD3;color:#8A5A07}.r{background:#FADDE0;color:#A62B36}.z{background:#E8EDF2;color:var(--mute)}.b{background:#DCEBF8;color:#1F4E80}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:20px}
+.g{background:#DDF4EA;color:#15734E}.y{background:#FFF0C9;color:#7A5200}.r{background:#FADDE0;color:#A62B36}.z{background:#F1E7E2;color:var(--mute)}.b{background:#FFE3D6;color:#B8290E}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.chip{font-size:12px;font-weight:700;padding:4px 9px;border-radius:9px}
-.desc{font-size:13px;background:var(--paper);border-radius:10px;padding:9px 11px;white-space:pre-line}
+.chip{font-size:13px;font-weight:700;padding:4px 9px;border-radius:9px}
+.desc{font-size:14px;background:var(--paper);border-radius:10px;padding:9px 11px;white-space:pre-line}
 .seg{display:flex;background:var(--mist);border-radius:12px;padding:4px;margin-bottom:14px;gap:2px;overflow-x:auto}
-.seg button{flex:1;border:0;background:none;padding:9px 10px;border-radius:9px;font:600 13px Poppins,system-ui;color:var(--mute);white-space:nowrap}
+.seg button{flex:1;border:0;background:none;padding:9px 10px;border-radius:9px;font:600 14px 'Plus Jakarta Sans',system-ui;color:var(--mute);white-space:nowrap}
 .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
 .arow{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
-.arow span{flex:1;font-size:13.5px}
+.arow span{flex:1;font-size:14.5px}
 .lvs{display:flex;gap:5px}
-.lv{min-width:40px;border:1.5px solid var(--line);background:#fff;color:var(--mute);border-radius:9px;padding:7px 0;font:700 12px Poppins,system-ui}
+.lv{min-width:40px;border:1.5px solid var(--line);background:#fff;color:var(--mute);border-radius:9px;padding:7px 0;font:700 13px 'Plus Jakarta Sans',system-ui}
 .lv.on{color:#fff;border-color:transparent}.lv.l4{background:var(--ok)}.lv.l3{background:var(--ink2)}.lv.l2{background:var(--amber)}.lv.l1{background:var(--bad)}
-.star{color:var(--amber);font-size:19px;letter-spacing:2px}
+.star{color:var(--amber);font-size:20.5px;letter-spacing:2px}
 .cnt{display:flex;align-items:center;gap:10px}
-.cnt button{width:38px;height:38px;border-radius:12px;border:0;background:var(--mist);color:var(--ink);font:700 20px Poppins}
-.cnt b{min-width:26px;text-align:center;font-size:17px}
+.cnt button{width:38px;height:38px;border-radius:12px;border:0;background:var(--mist);color:var(--ink);font:700 21.5px 'Plus Jakarta Sans',system-ui,sans-serif}
+.cnt b{min-width:26px;text-align:center;font-size:18.5px}
 .sch{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
 .sch:last-child{border:0}
-.sch time{font-weight:700;color:var(--ink2);font-size:12.5px;min-width:88px}
-.credit{text-align:center;color:var(--mute);font-size:12px;margin:22px 0 4px}
+.sch time{font-weight:700;color:var(--ink2);font-size:13.5px;min-width:88px}
+.credit{text-align:center;color:var(--mute);font-size:13px;margin:22px 0 4px}
 .credit b{color:var(--ink)}
 .prev{width:84px;height:84px;border-radius:14px;object-fit:contain;background:var(--paper);border:1px solid var(--line)}
 details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:8px}
 summary{font-weight:600}
-details p,details ul{margin:8px 0 0;color:var(--mute);font-size:13px}
+details p,details ul{margin:8px 0 0;color:var(--mute);font-size:14px}
 details ul{padding-left:18px}
-#splash{position:fixed;inset:0;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:24px;background:radial-gradient(circle at 85% 12%,rgba(20,184,166,.5),transparent 45%),radial-gradient(circle at 10% 95%,rgba(242,169,59,.25),transparent 40%),linear-gradient(165deg,var(--deep),var(--ink2));transition:opacity .6s,visibility .6s}
+#splash{position:fixed;inset:0;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:24px;background:radial-gradient(circle at 85% 12%,rgba(255,150,50,.5),transparent 45%),radial-gradient(circle at 10% 95%,rgba(255,205,120,.25),transparent 40%),linear-gradient(165deg,var(--deep),var(--ink2));transition:opacity .6s,visibility .6s}
+
+#pv{position:fixed;inset:0;z-index:120;display:flex;flex-direction:column;background:#E9DFDB}
+.pvh{background:linear-gradient(135deg,var(--deep),var(--ink2));color:#fff;padding:calc(env(safe-area-inset-top,0px) + 10px) 12px 12px;display:flex;align-items:center;gap:10px;border-radius:0 0 20px 20px}
+.pvh button{border:0;background:rgba(255,255,255,.16);color:#fff;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;padding:0;flex:none}
+.pvh svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.pvt{flex:1;min-width:0}.pvt b{display:block;font-size:17px}.pvt span{display:block;color:var(--sky);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pvn{font-style:normal;font-weight:700;font-size:13px;background:rgba(255,255,255,.18);border-radius:20px;padding:5px 11px;white-space:nowrap}
+.pvb{flex:1;overflow:auto;padding:14px 12px;display:flex;flex-direction:column;align-items:flex-start;-webkit-overflow-scrolling:touch}
+.pvp{background:#fff;margin:0 auto 14px;box-shadow:0 2px 14px rgba(43,14,9,.28);flex:none}
+.pvp canvas{display:block;width:100%;height:auto}
+.pvl{margin:auto;color:var(--mute);text-align:center}
+.pvf{display:flex;gap:10px;align-items:center;padding:10px 12px calc(env(safe-area-inset-bottom,0px) + 10px);background:var(--card);border-top:1px solid var(--line)}
+.pvf .zb{width:46px;height:46px;border-radius:14px;border:0;background:var(--mist);color:var(--ink);font:700 22px 'Plus Jakarta Sans',system-ui;padding:0}
+.pvf .btn{flex:1}
 #splash.out{opacity:0;visibility:hidden}
-#splash svg{width:104px;height:104px;border-radius:28px;box-shadow:0 16px 44px rgba(0,0,0,.45);animation:pop .8s cubic-bezier(.2,1.4,.4,1) both}
-#splash h1{margin:24px 0 8px;font-size:48px;font-weight:800;letter-spacing:10px;padding-left:10px;animation:rise .7s .35s both}
-#splash p{margin:0;color:var(--sky);font-size:14.5px;max-width:290px;animation:rise .7s .6s both}
-#splash small{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 28px);color:rgba(255,255,255,.7);font-size:12.5px;animation:rise .7s .9s both}
+#splash .logo{width:150px;height:150px;border-radius:36px;box-shadow:0 16px 44px rgba(0,0,0,.45);animation:pop .8s cubic-bezier(.2,1.4,.4,1) both}
+#splash h1{margin:28px 0 10px;font-size:64px;font-weight:800;letter-spacing:8px;padding-left:8px;animation:rise .7s .35s both}
+#splash p{margin:0;color:var(--sky);font-size:16px;max-width:310px;animation:rise .7s .6s both}
+#splash small{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 28px);color:rgba(255,255,255,.7);font-size:13.5px;animation:rise .7s .9s both}
 @keyframes pop{from{transform:scale(.4) rotate(-12deg);opacity:0}}
 @keyframes rise{from{transform:translateY(16px);opacity:0}}
 @media (prefers-reduced-motion:reduce){#splash *{animation:none!important}}
@@ -122,6 +136,7 @@ details ul{padding-left:18px}
 </div>
 <input type="file" id="file" hidden>
 <script src="xlsx.full.min.js"></script>
+<script src="pdf.min.js"></script>
 <script src="jspdf.umd.min.js"></script>
 <script src="jspdf.plugin.autotable.min.js"></script>
 <script>
@@ -154,7 +169,7 @@ let fileMode='siswa',draftP=null,jf=null,lf=null,kf=null,ag=null,jd=null,pfDraft
 
 const LV={4:['SB','Sangat Baik','g'],3:['B','Baik','b'],2:['C','Cukup','y'],1:['PB','Perlu Bimbingan','r']};
 const DEF_ASPEK=['Religius','Disiplin','Jujur','Tanggung jawab','Gotong royong','Santun'];
-const LOGO=`<svg viewBox="0 0 64 64"><defs><linearGradient id="lgx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#lgx)"/><path d="M13 24c6-3.500 13-3.500 19 .5 6-4 13-4 19-.5v25c-6-3.500-13-3.500-19 .5-6-4-13-4-19-.5z" fill="#fff"/><path d="M32 24.500v25" stroke="#1E3A8A" stroke-width="2"/><path d="M32 7l2.900 5.900 6.500.9-4.700 4.600 1.100 6.500L32 21.800l-5.800 3.100 1.100-6.500-4.700-4.600 6.500-.9z" fill="#FBBF24"/></svg>`;
+const LOGO=`<img class="logo" src="logo.png" alt="RIDEA">`;
 const ICON={
  home:'<path d="M3 11l9-8 9 8M5 9.500V21h14V9.500M10 21v-6h4v6"/>',
  jurnal:'<path d="M5 3h12a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2zM5 19a2 2 0 0 1 2-2h12M9 7h6M9 11h6"/>',
@@ -332,7 +347,7 @@ function peringatan(){
   return R;
 }
 function modalBell(){
-  const R=peringatan(),sec=(t,a,e)=>`<div class="card"><div class="title">${t} (${a.length})</div>${a.length?`<ul style="margin:8px 0 0;padding-left:18px;font-size:13px">${a.slice(0,40).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${a.length>40?`<p class="sub">dan ${a.length-40} lainnya</p>`:''}`:`<p class="sub" style="margin:6px 0 0">${e}</p>`}</div>`;
+  const R=peringatan(),sec=(t,a,e)=>`<div class="card"><div class="title">${t} (${a.length})</div>${a.length?`<ul style="margin:8px 0 0;padding-left:18px;font-size:14px">${a.slice(0,40).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${a.length>40?`<p class="sub">dan ${a.length-40} lainnya</p>`:''}`:`<p class="sub" style="margin:6px 0 0">${e}</p>`}</div>`;
   modal(`<h2>Pemberitahuan</h2>${sec('Alfa lebih dari 3 kali',R.alfa,'Tidak ada siswa.')}${sec('Nilai di bawah KKM',R.kkm,'Tidak ada siswa.')}${sec('Tugas belum selesai',R.tugas,'Semua tugas selesai.')}`);
 }
 
@@ -408,7 +423,7 @@ home(){
   <button class="pbtn" data-periode>${periodeLabel()} ▾</button></div>
   <div class="card"><div class="title" style="margin-bottom:4px">Jadwal hari ini</div>${sch||'<div class="sub">Tidak ada jadwal mengajar atau agenda hari ini.</div>'}</div>
   <div class="row" style="margin:6px 0 10px"><h2 class="grow" style="margin:0">Kelas</h2><button class="btn sm" data-add-kelas>+ Kelas</button></div>
-  ${kl.map(k=>`<div class="card row ${k.id===db.aktif?'sel':''}" data-kelas-open="${k.id}"><div class="grow title" style="font-size:16px">${esc(k.nama)}</div><button class="btn ghost sm" data-edit-kelas="${k.id}" style="color:var(--ink2)">Ubah</button><button class="btn ghost sm" data-del-kelas="${k.id}">Hapus</button></div>`).join('')||empty('Belum ada kelas di periode ini.<br>Ketuk + Kelas untuk memulai, misalnya VII A.')}
+  ${kl.map(k=>`<div class="card row ${k.id===db.aktif?'sel':''}" data-kelas-open="${k.id}"><div class="grow title" style="font-size:17.5px">${esc(k.nama)}</div><button class="btn ghost sm" data-edit-kelas="${k.id}" style="color:var(--ink2)">Ubah</button><button class="btn ghost sm" data-del-kelas="${k.id}">Hapus</button></div>`).join('')||empty('Belum ada kelas di periode ini.<br>Ketuk + Kelas untuk memulai, misalnya VII A.')}
   <div class="credit">${CREDIT.replace('Niko EA, M.Pd','<b>Niko EA, M.Pd</b>')}</div>`;
 },
 menu(){
@@ -512,7 +527,7 @@ langgar(){
   <label class="fl">Deskripsi pelanggaran</label><textarea data-lf="desc" rows="3">${esc(lf.desc)}</textarea>
   <button class="btn wide" style="margin-top:14px" data-simpan-langgar>Simpan Pelanggaran</button></div>
   <h2 style="margin-top:16px">Riwayat pelanggaran</h2>
-  ${L.map(x=>{const s=db.siswa.find(y=>y.id===x.sid),k=db.kelas.find(y=>y.id===x.kelasId);return `<div class="card row"><div class="grow"><div class="title">${esc(s?s.nama:'-')}</div><div class="sub">${tglPendek(x.tgl)}, Kelas ${esc(k?k.nama:'')}</div><div style="font-size:13px;margin-top:4px">${esc(x.desc)}</div></div><button class="btn ghost sm" data-del-langgar="${x.id}">Hapus</button></div>`}).join('')||empty('Belum ada pelanggaran tercatat.')}`;
+  ${L.map(x=>{const s=db.siswa.find(y=>y.id===x.sid),k=db.kelas.find(y=>y.id===x.kelasId);return `<div class="card row"><div class="grow"><div class="title">${esc(s?s.nama:'-')}</div><div class="sub">${tglPendek(x.tgl)}, Kelas ${esc(k?k.nama:'')}</div><div style="font-size:14px;margin-top:4px">${esc(x.desc)}</div></div><button class="btn ghost sm" data-del-langgar="${x.id}">Hapus</button></div>`}).join('')||empty('Belum ada pelanggaran tercatat.')}`;
 },
 tugas(){
   const k=kelasAktif(),sl=siswaKelas(),L=db.tugas.filter(t=>t.kelasId===k.id);
@@ -526,7 +541,7 @@ profilsiswa(){
   if(!sl.find(s=>s.id===db.psSiswa))db.psSiswa=sl[0].id;
   const s=sl.find(x=>x.id===db.psSiswa),R=ringkasSiswa(s),inf=db.siswaInfo[s.id]||{};
   return `<select data-ps-siswa style="margin-bottom:12px">${opt(sl.map(x=>[x.id,x.nama]),s.id)}</select>
-  <div class="card"><div class="row"><div class="grow"><div class="title" style="font-size:16px">${esc(s.nama)}</div><div class="sub">Kelas ${esc(R.k.nama)}</div></div><span class="pill ${predCls(R.pred)}">${R.pred}</span></div>
+  <div class="card"><div class="row"><div class="grow"><div class="title" style="font-size:17.5px">${esc(s.nama)}</div><div class="sub">Kelas ${esc(R.k.nama)}</div></div><span class="pill ${predCls(R.pred)}">${R.pred}</span></div>
   <div class="stat" style="margin:12px 0 0"><div><b>${R.c.S}</b><span>Sakit</span></div><div><b>${R.c.I}</b><span>Izin</span></div><div><b>${R.c.A}</b><span>Alfa</span></div></div></div>
   <div class="card"><div class="title">Nilai (rata-rata ${R.rata===null?'-':R.rata})</div>${R.nrs.map(x=>`<div class="arow"><span>${esc(x.m.nama)}</span><span class="pill ${x.nr<(x.m.kktp||75)?'r':'g'}" style="flex:none">${x.nr}</span></div>`).join('')||'<p class="sub">Belum ada nilai.</p>'}</div>
   <div class="card"><div class="title">Nilai sikap</div><div class="desc" style="margin-top:8px">${esc(R.sk.desk)}</div></div>
@@ -932,7 +947,34 @@ async function pulihkan(f){
 /* ===== PDF: kop, tanda tangan, laporan ===== */
 const pdfOk=()=>{if(!window.jspdf){toast('Library PDF belum termuat');return false}return true};
 const newDoc=(landscape)=>new window.jspdf.jsPDF({unit:'mm',format:'a4',orientation:landscape?'landscape':'portrait'});
-const pdfOut=(doc,name)=>berkas(name,doc.output('datauristring').split(',')[1],'application/pdf');
+async function pratinjauPDF(doc,name,b64){
+  const bytes=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));
+  const old=document.getElementById('pv');if(old)old.remove();
+  const ov=document.createElement('div');ov.id='pv';
+  ov.innerHTML=`<div class="pvh"><button data-x aria-label="Tutup"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="pvt"><b>Pratinjau A4</b><span>${esc(name)}</span></div><i class="pvn" id="pvn">-</i></div><div class="pvb"><div class="pvl">Menyiapkan pratinjau...</div></div><div class="pvf"><button class="zb" data-z="-1" aria-label="Perkecil">&minus;</button><button class="zb" data-z="1" aria-label="Perbesar">+</button><button class="btn" data-s>Simpan / Bagikan PDF</button></div>`;
+  document.body.appendChild(ov);
+  const host=ov.querySelector('.pvb'),num=ov.querySelector('#pvn');
+  ov.querySelector('[data-x]').onclick=()=>ov.remove();
+  ov.querySelector('[data-s]').onclick=()=>berkas(name,b64,'application/pdf');
+  let z=1;const wraps=[],base=Math.min(innerWidth-24,820);
+  const setZ=()=>wraps.forEach(w=>w.style.width=(base*z)+'px');
+  ov.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{z=Math.min(2.5,Math.max(.6,z+Number(b.dataset.z)*.3));setZ()});
+  const cur=()=>{let n=1;wraps.forEach((w,i)=>{if(w.offsetTop-host.offsetTop-host.scrollTop<host.clientHeight*.5)n=i+1});num.textContent='Hal '+n+'/'+wraps.length};
+  host.onscroll=cur;
+  try{
+    pdfjsLib.GlobalWorkerOptions.workerSrc='pdf.worker.min.js';
+    const pdf=await pdfjsLib.getDocument({data:bytes}).promise;
+    host.innerHTML='';
+    for(let i=1;i<=pdf.numPages;i++){
+      const pg=await pdf.getPage(i),v0=pg.getViewport({scale:1}),vp=pg.getViewport({scale:Math.min(4,(base*2.2)/v0.width)});
+      const w=document.createElement('div');w.className='pvp';w.style.width=(base*z)+'px';
+      const cv=document.createElement('canvas');cv.width=vp.width;cv.height=vp.height;w.appendChild(cv);host.appendChild(w);wraps.push(w);
+      await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;
+      cur();
+    }
+  }catch(err){ov.remove();toast('Pratinjau gagal, file langsung dibagikan');await berkas(name,b64,'application/pdf')}
+}
+const pdfOut=(doc,name)=>{const b64=doc.output('datauristring').split(',')[1];return window.pdfjsLib?pratinjauPDF(doc,name,b64):berkas(name,b64,'application/pdf')};
 function kop(doc,w){
   const pf=db.profil;let y=13;
   if(pf.logoKiri)try{doc.addImage(pf.logoKiri,'PNG',12,8,20,20)}catch(e){}
@@ -970,7 +1012,7 @@ async function eksporPresensiPDF(kid){
     const fs=dates.length>30?5:dates.length>18?6:8;
     doc.autoTable({startY:y+4,head:[['No','Nama Siswa',...dates.map(t=>t.slice(8)+'/'+t.slice(5,7)),'H','S','I','A','% Hadir']],
       body:sl.map((x,i)=>{const c=presRekap(k.id,x.id),t=c.H+c.S+c.I+c.A;return [i+1,x.nama,...dates.map(t2=>P[t2][x.id]||'-'),c.H,c.S,c.I,c.A,t?Math.round(c.H/t*100)+'%':'-']}),
-      theme:'grid',styles:{fontSize:fs,cellPadding:1.2,halign:'center'},headStyles:{fillColor:[18,53,91]},columnStyles:{1:{halign:'left',cellWidth:42}},margin:{left:10,right:10}});
+      theme:'grid',styles:{fontSize:fs,cellPadding:1.2,halign:'center'},headStyles:{fillColor:[184,41,14]},columnStyles:{1:{halign:'left',cellWidth:42}},margin:{left:10,right:10}});
     ttd(doc,doc.lastAutoTable.finalY+10,W);
   });
   if(!any)return toast('Belum ada presensi tersimpan untuk diekspor');
@@ -986,7 +1028,7 @@ async function eksporJurnal(kid){
     doc.setFont('helvetica','normal');doc.setFontSize(10);doc.text(`Kelas: ${k.nama}   |   ${periodeLabel()}`,W/2,y,{align:'center'});
     doc.autoTable({startY:y+4,head:[['No','Tanggal','Mata Pelajaran','Judul','KBM yang Dilaksanakan','Tugas / PR','Hal. Terakhir','Catatan Absensi']],
       body:it.map((j,i)=>{const m=db.mapel.find(x=>x.id===j.mapelId);return [i+1,tglPendek(j.tgl),m?m.nama:'-',j.judul,j.kbm||'-',j.tugas||'-',j.hal||'-',absensiNote(k.id,j.tgl)]}),
-      theme:'grid',styles:{fontSize:8,cellPadding:1.8,valign:'top'},headStyles:{fillColor:[18,53,91]},columnStyles:{0:{cellWidth:9,halign:'center'},1:{cellWidth:20},2:{cellWidth:28},6:{cellWidth:17},7:{cellWidth:48}},margin:{left:12,right:12}});
+      theme:'grid',styles:{fontSize:8,cellPadding:1.8,valign:'top'},headStyles:{fillColor:[184,41,14]},columnStyles:{0:{cellWidth:9,halign:'center'},1:{cellWidth:20},2:{cellWidth:28},6:{cellWidth:17},7:{cellWidth:48}},margin:{left:12,right:12}});
     ttd(doc,doc.lastAutoTable.finalY+10,W);
   });
   if(!any)return toast('Belum ada jurnal untuk diekspor');
@@ -1011,20 +1053,20 @@ async function buatRapor(){
     y+=3;tebal();doc.text('A. Capaian Kompetensi',15,y);
     doc.autoTable({startY:y+2,head:[['No','Mata Pelajaran','Nilai Akhir','Capaian Kompetensi']],
       body:ml.map((m,i)=>{const nr=hitungNR(getN(m.id,x.id));return [i+1,m.nama,nr===''?'-':nr,deskripsi(m,x)]}),
-      theme:'grid',styles:{fontSize:8.5,cellPadding:2,valign:'top'},headStyles:{fillColor:[18,53,91]},
+      theme:'grid',styles:{fontSize:8.5,cellPadding:2,valign:'top'},headStyles:{fillColor:[184,41,14]},
       columnStyles:{0:{cellWidth:10,halign:'center'},1:{cellWidth:38},2:{cellWidth:20,halign:'center'}},margin:{left:15,right:15}});
     y=doc.lastAutoTable.finalY+8;need(60);
     tebal();doc.setFontSize(10);doc.text('B. Sikap',15,y);
     const as=aspekKelas(k.id),d=getS(x.id),f=sikapInfo(k.id,x.id);
     doc.autoTable({startY:y+2,head:[['No','Aspek Sikap','Predikat']],
       body:[...as.map((a,i)=>[i+1,a.nama,d[a.id]?LV[d[a.id]][1]:'-']),['','Predikat keseluruhan',f.p?LV[f.p][1]:'-'],[{content:'Deskripsi: '+f.desk,colSpan:3}]],
-      theme:'grid',styles:{fontSize:8.5,cellPadding:2},headStyles:{fillColor:[18,53,91]},
+      theme:'grid',styles:{fontSize:8.5,cellPadding:2},headStyles:{fillColor:[184,41,14]},
       columnStyles:{0:{cellWidth:10,halign:'center'},2:{cellWidth:40}},margin:{left:15,right:15}});
     y=doc.lastAutoTable.finalY+8;need(40);
     const c=presRekap(k.id,x.id);
     tebal();doc.setFontSize(10);doc.text('C. Ketidakhadiran',15,y);
     doc.autoTable({startY:y+2,head:[['Keterangan','Jumlah']],body:[['Sakit',c.S+' hari'],['Izin',c.I+' hari'],['Tanpa keterangan',c.A+' hari']],
-      theme:'grid',tableWidth:80,styles:{fontSize:8.5,cellPadding:2},headStyles:{fillColor:[18,53,91]},margin:{left:15}});
+      theme:'grid',tableWidth:80,styles:{fontSize:8.5,cellPadding:2},headStyles:{fillColor:[184,41,14]},margin:{left:15}});
     y=doc.lastAutoTable.finalY+10;need(80);
     normal();doc.setFontSize(10);
     doc.text(`${pf.kota||'.........'}, ${tgl}`,160,y,{align:'center'});y+=5.5;
