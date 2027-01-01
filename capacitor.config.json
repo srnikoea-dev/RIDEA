@@ -1,0 +1,8 @@
+{
+  "appId": "com.niko.ridea",
+  "appName": "RIDEA",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#4A0410"
+  }
+}
