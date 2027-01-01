@@ -13,6 +13,12 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - run: npm install
+      - name: Pasang kunci tanda tangan tetap
+        env:
+          KS: ${{ secrets.RIDEA_KEYSTORE }}
+        run: |
+          test -n "$KS" || { echo "Secret RIDEA_KEYSTORE belum diisi"; exit 1; }
+          mkdir -p ~/.android && echo "$KS" | base64 -d > ~/.android/debug.keystore
       - name: Salin library dan font (agar jalan offline)
         run: |
           mkdir -p www/fonts
@@ -26,6 +32,8 @@ jobs:
         run: sed -i 's|<string name="app_name">.*</string>|<string name="app_name">RIDEA</string>|; s|<string name="title_activity_main">.*</string>|<string name="title_activity_main">RIDEA</string>|' android/app/src/main/res/values/strings.xml
       - name: Izin notifikasi
         run: sed -i 's#</manifest>#    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>\n    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>\n</manifest>#' android/app/src/main/AndroidManifest.xml
+      - name: Salin suara notifikasi
+        run: mkdir -p android/app/src/main/res/raw && cp www/audio/*.mp3 android/app/src/main/res/raw/
       - name: Buat ikon dan splash RIDEA
         continue-on-error: true
         run: npx --yes @capacitor/assets generate --android
